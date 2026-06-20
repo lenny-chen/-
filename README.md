@@ -10,7 +10,7 @@
 [![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-blue.svg)](LICENSE)
 [![Stars](https://img.shields.io/github/stars/lenny-chen/yijianyuanxin)](https://github.com/lenny-chen/yijianyuanxin/stargazers)
 
-[📥 下载手册 (PDF 6.39 MB)](https://github.com/lenny-chen/yijianyuanxin/releases/latest) · [📖 在线阅读](https://github.com/lenny-chen/yijianyuanxin/blob/main/棱镜-v1.0-全书合集.md) · [🐛 提 Issue](https://github.com/lenny-chen/yijianyuanxin/issues)
+[📥 下载手册 (PDF 6.39 MB)](https://github.com/lenny-chen/yijianyuanxin/releases/latest) · [🐛 提 Issue](https://github.com/lenny-chen/yijianyuanxin/issues)
 
 </div>
 
@@ -58,13 +58,13 @@
 | **第 14-16 章** | 可视化图集 + 用户场景 + 部署运维 | 9 张可视化图集 |
 | **附录** | 工程参考 + 反向案例 | 完整代码 + 字段定义 + 适用边界 |
 
-完整内容请下载 PDF 或阅读源文件 [`棱镜-v1.0-全书合集.md`](棱镜-v1.0-全书合集.md)。
+完整内容请下载 PDF。
 
 ## 快速开始
 
 ```bash
 # 1. 下载最新 PDF
-wget https://github.com/lenny-chen/yijianyuanxin/releases/latest/download/棱镜-v1.0-全书合集.pdf
+wget https://github.com/lenny-chen/yijianyuanxin/releases/latest/download/product-manager-metaarchitecture-handbook.pdf
 
 # 2. 阅读核心章节(预计 90 分钟)
 #    第 1 章: 三维业务骨架(20 min)
